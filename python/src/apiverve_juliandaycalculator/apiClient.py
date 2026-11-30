@@ -24,7 +24,7 @@ class ValidationError(JuliandayAPIClientError):
 class JuliandayAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "date": {"type": "string", "required": True, "format": "date"}
+        "date": {"type": "string", "required": True, "format": "datetime"}
     }
 
     # Format validation patterns
