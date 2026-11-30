@@ -28,7 +28,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The Gregorian date in YYYY-MM-DD format
+          description: >-
+            The Gregorian date in YYYY-MM-DD format. An ISO date-time
+            (2024-03-15T18:00:00Z) is also accepted and sets the time used for
+            julianDate; without Z or an offset the time is read as UT
           example: '2024-03-15'
       responses:
         '200':
