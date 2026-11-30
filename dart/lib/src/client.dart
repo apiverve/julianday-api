@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/julianday?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [date] (required) - The Gregorian date in YYYY-MM-DD format [format: date]
+/// * [date] (required) - The Gregorian date in YYYY-MM-DD format. An ISO date-time (2024-03-15T18:00:00Z) is also accepted and sets the time used for julianDate; without Z or an offset the time is read as UT [format: datetime]
 class JuliandayClient {
   final String apiKey;
   final String baseUrl;
@@ -57,7 +57,7 @@ class JuliandayClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'date': ValidationRule(type: 'string', required: true, format: 'date'),
+    'date': ValidationRule(type: 'string', required: true, format: 'datetime'),
   };
 
   JuliandayClient(this.apiKey, {
