@@ -67,7 +67,7 @@ namespace APIVerve.API.JulianDayCalculator
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "date", new ValidationRule { Type = "string", Required = true, Format = "date" } }
+            { "date", new ValidationRule { Type = "string", Required = true, Format = "datetime" } }
         };
 
         /// <summary>Format validation patterns</summary>
