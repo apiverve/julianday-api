@@ -30,7 +30,7 @@ class juliandayWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/julianday';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"date":{"type":"string","required":true,"format":"date"}};
+        this.validationRules = {"date":{"type":"string","required":true,"format":"datetime"}};
     }
 
     /**
