@@ -32,6 +32,9 @@ declare module '@apiverve/julianday' {
       weekNumber:         number | null;
       dayOfYear:          number | null;
       daysFromToday:      number | null;
+      julianDate:         number | null;
+      timestampUTC:       Date | null;
+      mjd:                number | null;
   }
 
   export default class juliandayWrapper {
