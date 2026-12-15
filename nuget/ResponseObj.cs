@@ -52,6 +52,15 @@ namespace APIVerve.API.JulianDayCalculator
 
         [JsonProperty("daysFromToday")]
         public long? DaysFromToday { get; set; }
+
+        [JsonProperty("julianDate")]
+        public double? JulianDate { get; set; }
+
+        [JsonProperty("timestampUTC")]
+        public DateTimeOffset? TimestampUtc { get; set; }
+
+        [JsonProperty("mjd")]
+        public long? Mjd { get; set; }
     }
 
     public partial class Premium
