@@ -217,7 +217,10 @@ A real response from the Julian Day Calculator API:
     "dayOfWeek": "Friday",
     "weekNumber": 11,
     "dayOfYear": 75,
-    "daysFromToday": -340
+    "daysFromToday": -340,
+    "julianDate": 2460384.5,
+    "timestampUTC": "2024-03-15T00:00:00.000Z",
+    "mjd": 60384
   }
 }
 ```
