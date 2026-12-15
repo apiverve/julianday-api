@@ -63,6 +63,9 @@ class JuliandayData {
   num? weekNumber;
   num? dayOfYear;
   num? daysFromToday;
+  num? julianDate;
+  String? timestampUTC;
+  num? mjd;
 
   JuliandayData({
     this.gregorian,
@@ -72,6 +75,9 @@ class JuliandayData {
     this.weekNumber,
     this.dayOfYear,
     this.daysFromToday,
+    this.julianDate,
+    this.timestampUTC,
+    this.mjd,
   });
 
   factory JuliandayData.fromJson(Map<String, dynamic> json) => JuliandayData(
@@ -82,6 +88,9 @@ class JuliandayData {
       weekNumber: json['weekNumber'],
       dayOfYear: json['dayOfYear'],
       daysFromToday: json['daysFromToday'],
+      julianDate: json['julianDate'],
+      timestampUTC: json['timestampUTC'],
+      mjd: json['mjd'],
     );
 }
 
